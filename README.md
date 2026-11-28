@@ -7,6 +7,7 @@
   [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mithun-mohandas/)
   [![Behance](https://img.shields.io/badge/BEHANCE-1769FF?style=for-the-badge&logo=behance&logoColor=white)](https://behance.net/mithunmohandas)
   [![Gmail](https://img.shields.io/badge/GMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mithunsruthi@gmail.com)
+  [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/918075468241?text=Hi%20Mithun!)
 </div>
 
 ## 👨‍💻 About Me
@@ -43,29 +44,20 @@ My journey from graphic design and UI/UX to software engineering allows me to br
 
 ![Tools](https://skillicons.dev/icons?i=figma,git,github,postman,vercel&perline=9)
 
-**Also working with:** Zustand · Blazor · REST APIs · JWT · Mongoose · Axios · Chart.js
+**Also working with :** Zustand · Blazor · REST APIs · JWT · Mongoose · Axios · Chart.js
 
 ## 🚀 Featured Projects
 
 | Project | Overview | Technologies |
 | :--- | :--- | :--- |
 | **Krut AI** | AI-powered creative SaaS platform for product photography, image enhancement and advertising assets. | React, TypeScript, Tailwind CSS |
-| **Shipmate Suite** | Enterprise maritime procurement and planned maintenance applications. | Next.js, Blazor |
-| **[ESAP](https://github.com/mithunmohandas2/ESAP)** | Exam Seating Arrangement Planner developed for AWH Engineering College, Kozhikode, to simplify examination seating management. | — |
-| **[PingMe](https://github.com/mithunmohandas2/PingMe)** | Privacy-oriented, lightweight, real-time messaging PWA with cross-browser compatibility and image-sharing capabilities. | PWA |
-| **Lubie-Lu** | E-commerce application with authentication, order management and sales reporting. | Node.js, Express.js, EJS, Razorpay |
-| **Blooming Pink** | E-commerce website for handcrafted jewellery. | WordPress, Elementor, Razorpay |
+| **SPS & PMS (Shipmate)** | Enterprise maritime procurement and planned maintenance applications. | Next.js, Blazor |
+| **[ESAP](https://github.com/mithunmohandas2/ESAP)** | Exam Seating Arrangement Planner developed for AWH Engineering College, Kozhikode, to simplify examination seating management. | React.js |
+| **[PingMe](https://github.com/mithunmohandas2/PingMe)** | Privacy-oriented, lightweight, real-time messaging PWA with cross-browser compatibility and image-sharing capabilities. | Next.js (PWA), MongoDb |
+| **[Lubie-Lu](https://github.com/mithunmohandas2/LubieLu)** | E-commerce application with authentication, order management and sales reporting. | Node.js, Express.js, EJS, Razorpay |
+| **[Blooming Pink](https://www.bloomingpink.in/)** | E-commerce website for handcrafted jewellery. | WordPress, Elementor, Razorpay |
 
 Explore more on my **[personal website](https://mithunmohandas.in)**.
-
-## 📊 GitHub Analytics
-
-<div align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=mithunmohandas2&amp;show_icons=true&amp;hide_border=true&amp;bg_color=0d1117&amp;title_color=22d3ee&amp;text_color=c9d1d9&amp;icon_color=22d3ee" alt="GitHub statistics" />
-  <img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mithunmohandas2&amp;layout=compact&amp;hide_border=true&amp;bg_color=0d1117&amp;title_color=22d3ee&amp;text_color=c9d1d9" alt="Most used languages in public repositories" />
-  <br />
-  <img width="70%" src="https://streak-stats.demolab.com?user=mithunmohandas2&amp;theme=github-dark-blue&amp;hide_border=true&amp;background=0D1117&amp;ring=22D3EE&amp;fire=22D3EE&amp;currStreakLabel=22D3EE" alt="GitHub contribution streak" />
-</div>
 
 ## 🤝 Let's Connect
 
@@ -79,6 +71,6 @@ I'm interested in meaningful collaborations, challenging engineering problems an
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mithun-mohandas/)
   [![Behance](https://img.shields.io/badge/Behance-1769FF?style=for-the-badge&logo=behance&logoColor=white)](https://behance.net/mithunmohandas)
   [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mithunsruthi@gmail.com)
-
+  [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/918075468241?text=Hi%20Mithun!)
   <sub>Design with purpose. Develop with passion. Deliver with quality.</sub>
 </div>
